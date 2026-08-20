@@ -1,0 +1,2 @@
+"""Local stdio MCP adapter."""
+
